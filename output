@@ -1,0 +1,14 @@
+PS C:\Users\Selva\task2> & C:\Users\Selva\AppData\Local\Microsoft\WindowsApps\python3.12.exe c:/Users/Selva/task2/bmi.py
+Enter your weight in kg: 60
+Enter your height in meters: 157
+24.341758286340216
+PS C:\Users\Selva\task2> & C:\Users\Selva\AppData\Local\Microsoft\WindowsApps\python3.12.exe c:/Users/Selva/task2/bmi.py
+Enter your weight in kg: 90
+Enter your height in meters: 150
+40.0
+You are Obese
+PS C:\Users\Selva\task2> & C:\Users\Selva\AppData\Local\Microsoft\WindowsApps\python3.12.exe c:/Users/Selva/task2/bmi.py
+Enter your weight in kg: 40
+Enter your height in meters: 160
+15.624999999999996
+You are severely underweight
